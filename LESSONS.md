@@ -20,6 +20,10 @@ Před vytvořením událostí uprostřed týdne se zeptat, jestli dosavadní dny
 Uživatel dosud chodil na oběd do restaurace každý den, protože nevařil. První návrh s restaurací jako pevným bodem by to jen potvrdil. Chtěl flexibilitu: restaurace a hotový oběd z Rohlíku jsou rovnocenné a vybírá se podle menu, ceny a zbytku týdne, bez minima i maxima.
 Menu je známé až v pondělí, takže první nápad kupovat v neděli zásobu hotových obědů na jistotu nahradil lepší: jídelníček a objednávku dělat až po zveřejnění menu a koupit jen to, co se opravdu bude jíst.
 
+**U kroku z mrazáku psát oba konce: odkud a kam.**
+Krok „jahody 60 g do lednice“ v kalendáři vypadal, jako by se ovoce kupovalo nebo dávalo do lednice odjinud. Uživatel si toho všiml, protože z lednice se nic nebere: ovoce je zmražené a přesouvá se z mrazáku do lednice.
+Kroky proto znějí „vytáhni z mrazáku … a dej v misce do lednice“, v jídelníčku, v kalendáři i v `produkty.yaml`.
+
 ## Nástroje
 
 **Kalendář přidává výchozí upozornění, pokud se výslovně nevypne.**

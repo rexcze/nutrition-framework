@@ -79,7 +79,7 @@ Na rozmrazování se zapomíná, takže ho jídelníček plánuje stejně jako j
 | --- | --- | --- | --- |
 | Rohlíky, malé pečivo | k jídlu o 2–3 hodiny dřív (na večeři k odpolední svačině, na snídani večer předem) | na linku v uzavřeném sáčku, ať nevyschne | rovnou z mrazáku do horkovzdušné trouby, 180 °C asi 6–8 minut; nebo 20–30 s mikrovlnka a pak toastovač |
 | Bochník, krájený chléb | plátky zmrazit zvlášť a brát po kusech | stejně jako rohlíky | plátek rovnou do topinkovače |
-| Mražené ovoce | k večeři porci do misky do lednice na snídani | v lednici přes noc | rovnou zmražené do jogurtu, za 5–10 minut povolí |
+| Mražené ovoce | k večeři porci z mrazáku do misky do lednice na snídani | v lednici přes noc | rovnou zmražené do jogurtu, za 5–10 minut povolí |
 | Syrové nebo marinované maso, ryba | večer předem, u tlustých kusů ráno předchozího dne | **jen v lednici**, 12–24 h, na talíři kvůli šťávě | v uzavřeném sáčku do studené vody na 30–60 minut, vodu měnit; nikdy ne na lince |
 | Mražené hotové jídlo | nic, pokud obal říká ohřev ze zmrazeného | podle obalu | — |
 
