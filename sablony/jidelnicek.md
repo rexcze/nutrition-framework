@@ -16,14 +16,14 @@ Když zapomeneš: …
 
 ## Každý den stejně
 
-| Čas | Jídlo | Co | kcal | Bílkoviny |
-| --- | --- | --- | --- | --- |
-| | Snídaně | | | |
-| | Dopoledne | | | |
-| | Oběd | podle tabulky níže | | |
-| | Odpoledne | | | |
-| | Večeře | | | |
-| | **Celkem** | | | |
+| Čas | Jídlo | Co | kcal | Bílkoviny | Tuk |
+| --- | --- | --- | --- | --- | --- |
+| | Snídaně | | | | |
+| | Dopoledne | | | | |
+| | Oběd | podle tabulky níže | | | |
+| | Odpoledne | | | | |
+| | Večeře | | | | |
+| | **Celkem** | | | | |
 
 ## Obědy a večeře
 

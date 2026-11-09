@@ -11,6 +11,7 @@ Vstupy bere framework z profilu: hmotnost, hmotnost bez tuku, BMR a aktuální f
 | Bílkoviny | 1,6–2,0 g × hmotnost (kg) | přínos pro svaly se zhruba od 1,6 g/kg vyrovnává; cíl ~1,8 g/kg |
 | Bílkoviny v hlavním jídle | 30–40 g | 3 hlavní jídla + 1–2 svačiny |
 | Energie | podle fáze, viz níže | orientačně, chyba odhadů ±10 % |
+| Tuk | sleduje se u každého jídla, kde je znám | hodnoty ze štítku nebo z Rohlíku; u restaurací a nezjištěných věcí odhad s tildou (~). Rohlík uvádí i „z toho nasycené“, nenasycené se dopočítá jako rozdíl (mononenasycené a polynenasycené se nerozlišují). Cíl je volitelný, v profilu |
 | Vláknina | 25–30 g | ovoce, vločky, celozrnné pečivo, brambory, luštěniny |
 | Pití | 2–2,5 l | včetně kávy a čaje |
 
