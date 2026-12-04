@@ -13,7 +13,7 @@ Framework je jen logika. Osobní údaje (míry, preference, jídelníčky) patř
    ```
 2. **Vyplň profil**: zkopíruj `sablony/profil.md` do `nutrition-data/profil.md` a doplň míry, cíl, co nejíš, rozpočet a část „Pokyny pro agenta“. Profil patří jen do tvého soukromého repozitáře.
 3. **Připoj Rohlík.** Každý používá vlastní účet, nic se nesdílí.
-   - Adresa Rohlík MCP serveru: `https://mcp.rohlik.cz/mcp`
+   - Adresa Rohlík MCP serveru: `https://mcp.rohlik.cz/mcp` (přesně takhle, bez koncového lomítka). Přihlášení probíhá přes OAuth, klient tě vyzve k přihlášení do účtu Rohlíku. Potřebuješ aktivní účet u Rohlíku. Oficiální dokumentace a podmínky užití: <https://www.rohlik.cz/mcp-docs>.
    - Claude: Nastavení → Konektory → přidat vlastní konektor s touto adresou. V Claude Code: `claude mcp add --transport http rohlik https://mcp.rohlik.cz/mcp`.
    - Codex: `codex mcp add rohlik --url https://mcp.rohlik.cz/mcp`, nebo v `~/.codex/config.toml` sekce `[mcp_servers.rohlik]` s `url = "https://mcp.rohlik.cz/mcp"`.
    - Další agenti: přidej server jako vzdálený HTTP MCP server se stejnou adresou. Přihlásíš se vlastním účtem Rohlíku.
