@@ -58,3 +58,12 @@
 
 - Týdně: Kč, včetně restaurací
 - Na dny:
+
+## Pokyny pro agenta
+
+Osobní nastavení, která se nedají odvodit z frameworku. Příklady:
+
+- Rohlík: členství (např. Xtra bez minimální hodnoty objednávky), jen plnit košík
+- Potraviny, které nikdy neplánovat (např. vejce natvrdo)
+- Co je doma běžně a v jaké podobě (např. sýr v plátcích, ne strouhaný)
+- Jak často smí být stejná večeře (např. konzerva nejvýš 1× týdně)
