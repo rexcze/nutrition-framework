@@ -30,9 +30,18 @@ Rybí hotová jídla s 30 g bílkovin na Rohlíku chyběla (stav 10/2026); ryba 
 
 Velké balení bývá o čtvrtinu až třetinu levnější na kilo a dovoluje porci odměřit podle chuti. Vyplatí se jen u věcí, které se spotřebují dřív, než se otevřené zkazí. Po otevření platí pravidlo z tabulky výše, a proto se pro zbytek týdne přikupují malá zatavená balení. Při výběru porovnávat cenu za kilo a složení: stejný produkt ve velkém balení je jasná volba, jiná tučnost nebo bílkovina ne.
 
+## Zachraň a ušetři a slevy
+
+Při každém sestavování jídelníčku se nejdřív projde sekce „Zachraň a ušetři“ na Rohlíku (zboží s blížícím se datem spotřeby za nižší cenu) a volitelně i zlevněné zboží.
+
+1. Z nabídky vybrat jen to, co do plánu dává smysl: dá se z toho sestavit jídlo, nevylučuje to profil a vejde se to do limitů.
+2. **Datum spotřeby musí sedět na den, kdy se jídlo sní.** Čerstvé maso nebo hotové jídlo s datem za dva dny patří na začátek týdne, ne na pátek. Co nejde zamrazit a nestihlo by se, se nebere.
+3. Nalezené položky navrhnout uživateli a porovnat jejich cenu se zásobami doma a s běžnou cenou stejné věci.
+4. **Nikdy nic nepřidávat jen proto, že je to ve slevě.** Sleva není důvod k nákupu, jen k výběru levnější varianty věci, která je v plánu.
+
 ## Postup
 
 1. Sestavit jídelníček, z něj košík.
-2. Ověřit dostupnost a ceny (slevy se mění).
+2. Projít „Zachraň a ušetři“ (viz výše), pak ověřit dostupnost a ceny (slevy se mění).
 3. Zkontrolovat rozpočet z profilu, včetně plánovaných restaurací.
-4. Objednávku potvrzuje vždy člověk, ne Claude.
+4. Agent jen naplní košík. Doručovací sloty a objednávku řeší vždy člověk.

@@ -1,8 +1,27 @@
 # Stravovací framework
 
-Systém pravidel, jak jíst bez každodenního rozhodování a skoro bez vaření. Určený pro rekompozici (méně tuku, víc svalů) a pro lidi, pro které je příprava jídla věčný boj. Nákupy přes Rohlík.cz, plánování s Claudem.
+Systém pravidel, jak jíst bez každodenního rozhodování a skoro bez vaření. Určený pro rekompozici (méně tuku, víc svalů) a pro lidi, pro které je příprava jídla věčný boj. Nákupy přes Rohlík.cz, plánování s AI agentem (Claude, Codex a další).
 
 Framework je jen logika. Osobní údaje (míry, preference, jídelníčky) patří do samostatného, soukromého repozitáře s daty.
+
+## Rychlý start
+
+1. **Naklonuj** framework a vedle něj založ vlastní **soukromý** repozitář `nutrition-data` podle `sablony/README.md`:
+   ```
+   git clone https://github.com/rexcze/nutrition-framework
+   mkdir nutrition-data && cd nutrition-data && git init
+   ```
+2. **Vyplň profil**: zkopíruj `sablony/profil.md` do `nutrition-data/profil.md` a doplň míry, cíl, co nejíš, rozpočet a část „Pokyny pro agenta“. Profil patří jen do tvého soukromého repozitáře.
+3. **Připoj Rohlík.** Každý používá vlastní účet, nic se nesdílí.
+   - Adresa Rohlík MCP serveru: `https://mcp.rohlik.cz/mcp` (přesně takhle, bez koncového lomítka). Přihlášení probíhá přes OAuth, klient tě vyzve k přihlášení do účtu Rohlíku. Potřebuješ aktivní účet u Rohlíku. Oficiální dokumentace a podmínky užití: <https://www.rohlik.cz/mcp-docs>.
+   - Claude: Nastavení → Konektory → přidat vlastní konektor s touto adresou. V Claude Code: `claude mcp add --transport http rohlik https://mcp.rohlik.cz/mcp`.
+   - Codex: `codex mcp add rohlik --url https://mcp.rohlik.cz/mcp`, nebo v `~/.codex/config.toml` sekce `[mcp_servers.rohlik]` s `url = "https://mcp.rohlik.cz/mcp"`.
+   - Další agenti: přidej server jako vzdálený HTTP MCP server se stejnou adresou. Přihlásíš se vlastním účtem Rohlíku.
+4. **Otevři agenta ve složce frameworku** (s `nutrition-data` hned vedle) a napiš: „Udělej jídelníček na příští týden.“
+   - Agent si instrukce najde sám: Codex, Cursor a další čtou `AGENTS.md`, Claude Code `CLAUDE.md`, který na `AGENTS.md` odkazuje.
+   - Claude Code navíc nabízí skill `jidelnicek` (`.claude/skills/jidelnicek/SKILL.md`).
+
+Agent sestaví jídelníček, projde na Rohlíku „Zachraň a ušetři“ a slevy, naplní košík a objednávku nechá na tobě.
 
 ## Dva repozitáře
 
@@ -38,7 +57,9 @@ framework/
   06-faze.md                # rekonvalescence, udržení, rekompozice
   zdroje.md
 sablony/                    # kostra data repozitáře
-CLAUDE.md                   # instrukce pro Clauda
+AGENTS.md                   # instrukce pro všechny agenty (Claude, Codex, Cursor…)
+CLAUDE.md                   # odkaz na AGENTS.md pro Claude Code
+.claude/skills/jidelnicek/  # skill: jídelníček → Rohlík → košík
 ```
 
 ## Upozornění

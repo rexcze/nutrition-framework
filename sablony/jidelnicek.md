@@ -14,7 +14,21 @@ Co vytáhnout nebo připravit předem a kdy, podle `framework/03-struktura-dne.m
 
 Když zapomeneš: …
 
-## Každý den stejně
+## Přehled týdne
+
+Jedna tabulka den × jídlo na celý týden, nic se nezkracuje na „každý den stejně“. Jídlo, které se nejí, je „vynecháno“.
+
+| Den | Snídaně | Dopolední svačina | Oběd | Odpolední svačina | Večeře |
+| --- | --- | --- | --- | --- | --- |
+| Po | | | | | |
+| Út | | | | | |
+| St | | | | | |
+| Čt | | | | | |
+| Pá | | | | | |
+| So | | | | | |
+| Ne | | | | | |
+
+## Časy a makra jednoho dne
 
 | Čas | Jídlo | Co | kcal | Bílkoviny | Tuk |
 | --- | --- | --- | --- | --- | --- |
