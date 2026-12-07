@@ -55,6 +55,7 @@ framework/
   04-sladke-a-chute.md
   05-nakup-na-rohliku.md    # kritéria výběru, trvanlivost, postup
   06-faze.md                # rekonvalescence, udržení, rekompozice
+  07-doplnky-stravy.md      # doplňky: příjem, limity, načasování (volitelné)
   zdroje.md
 sablony/                    # kostra data repozitáře
 AGENTS.md                   # instrukce pro všechny agenty (Claude, Codex, Cursor…)

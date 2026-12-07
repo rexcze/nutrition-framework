@@ -40,6 +40,11 @@
 
 **Vylučovací seznam pro hotová jídla:**
 
+## Doplňky stravy
+
+- Beru doplňky: ano / ne (podle `framework/07-doplnky-stravy.md`; když ano, podrobnosti jsou v `doplnky.md`)
+- Doplňky v kalendáři: ano / ne
+
 ## Návyky
 
 - Káva:

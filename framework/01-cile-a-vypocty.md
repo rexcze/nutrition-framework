@@ -14,6 +14,7 @@ Vstupy bere framework z profilu: hmotnost, hmotnost bez tuku, BMR a aktuální f
 | Tuk | sleduje se u každého jídla, kde je znám | hodnoty ze štítku nebo z Rohlíku; u restaurací a nezjištěných věcí odhad s tildou (~). Rohlík uvádí i „z toho nasycené“, nenasycené se dopočítá jako rozdíl (mononenasycené a polynenasycené se nerozlišují). Cíl je volitelný, v profilu |
 | Vláknina | 25–30 g | ovoce, vločky, celozrnné pečivo, brambory, luštěniny |
 | Pití | 2–2,5 l | včetně kávy a čaje |
+| Doplňky stravy | podle `07-doplnky-stravy.md` | přičítají se k příjmu z jídla a hlídají se proti limitům; jen když je uživatel bere |
 
 ## Odhad výdeje
 

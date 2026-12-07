@@ -14,6 +14,15 @@ Co vytáhnout nebo připravit předem a kdy, podle `framework/03-struktura-dne.m
 
 Když zapomeneš: …
 
+## Doplňky
+
+Jen když je v datech `doplnky.md`. Podle `framework/07-doplnky-stravy.md`: kdy, co, kolik a na které jídlo navazuje. Součet z doplňků se hlídá proti limitům.
+
+| Kdy | Co | Množství | Navazuje na |
+| --- | --- | --- | --- |
+| po probuzení | | | nalačno |
+| | | | |
+
 ## Přehled týdne
 
 Jedna tabulka den × jídlo na celý týden, nic se nezkracuje na „každý den stejně“. Jídlo, které se nejí, je „vynecháno“.
