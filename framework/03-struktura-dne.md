@@ -24,6 +24,8 @@ Příklad pro oběd ve 12 a spánek ve 23:
 | 17:00–18:00 | Večeře |
 | od 20:00 | Kuchyně zavřená |
 
+Doplňky stravy, pokud je uživatel bere, mají v rozvrhu vlastní místa navázaná na jídla a spánek (nalačno po probuzení, ke snídani, před spaním). Pravidla, odstupy a limity jsou v `07-doplnky-stravy.md`; kapsle s vodou se nepočítá jako jídlo.
+
 ## Šablony jídel
 
 | Jídlo | Šablona | Příprava | Bílkoviny |
