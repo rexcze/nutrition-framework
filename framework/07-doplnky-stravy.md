@@ -37,7 +37,7 @@ Když součet z doplňků mez překročí, agent to napíše a návrh neschvál�
 
 ## Načasování v denním režimu
 
-Doplňky se plánují stejně jako jídla: jsou v denním rozvrhu (viz `03-struktura-dne.md`, část Doplňky v režimu dne) a navazují na pevné body, ne na hodinový čas. Obecná pravidla:
+Doplňky se plánují stejně jako jídla: jsou v denním rozvrhu (viz `03-struktura-dne.md`, část Načasování) a navazují na pevné body, ne na hodinový čas. Obecná pravidla:
 
 - **Nalačno** (po probuzení, před snídaní) se berou doplňky, u kterých to určuje obal nebo záleží na vstřebání. Vždy se sklenicí vody.
 - **K jídlu** se berou doplňky, které dráždí žaludek, nebo rozpustné v tucích (vitaminy A, D, E, K). Navazují na konkrétní jídlo: „ke snídani“, ne „v 8:15“.
